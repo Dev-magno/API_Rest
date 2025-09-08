@@ -18,7 +18,7 @@ func main() {
 	router.HandleFunc("/api/clients/{id}", handlers.UpdateClients).Methods("PUT")
 	router.HandleFunc("/api/clients/{id}", handlers.DeleteClients).Methods("DELETE")
 
-	log.Println("✅ API rodando em: http://localhost:8000")
-	log.Println("📂 Endpoint de clientes: GET http://localhost:8000/api/clients")
+	log.Println("API rodando em: http://localhost:8000")
+	log.Println("Endpoint de clientes: GET http://localhost:8000/api/clients")
 	log.Fatal(http.ListenAndServe(":8000", router))
 }
